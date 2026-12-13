@@ -99,19 +99,51 @@ const certifications = [
 const achievements = [
   {
     id: 1,
+    title: "Oracle Certified Associate, Java SE 8 Programmer I (1Z0-808)",
+    org: "Oracle Corporation",
+    date: "Oct 2025",
+    icon: "🏅",
+    desc: "Holding the globally recognized prestigious certification from Oracle Corporation (1Z0-808, Java SE 8 Programmer I), validating industry standard mastery in core Java, OOP design, and JVM architecture through a rigorous professional examination."
+  },
+  {
+    id: 2,
+    title: "500+ LeetCode Questions & 8+ Badges",
+    org: "LeetCode",
+    date: "Java & DSA",
+    icon: "💻",
+    desc: "Solved 500+ LeetCode questions and earned 8+ valuable badges with consistent problem solving across data structures and algorithms in Java."
+  },
+  {
+    id: 3,
+    title: "160+ Day Coding Streak",
+    org: "LeetCode",
+    date: "Consistency",
+    icon: "🔥",
+    desc: "Maintained a 160 day streak with consistent daily performance across data structures and algorithms in Java."
+  },
+  {
+    id: 4,
+    title: "Top 10% in LeetCode Contests & Top 250,000 Rank",
+    org: "LeetCode",
+    date: "Competitive Coding",
+    icon: "🥇",
+    desc: "Achieved a Top 250,000 global rank and placed in the Top 10% in LeetCode contests through strong algorithmic problem solving."
+  },
+  {
+    id: 5,
+    title: "Dean's List (Top 20% in CSE)",
+    org: "Lovely Professional University",
+    date: "B.Tech CSE",
+    icon: "🎓",
+    desc: "Ranked among the top 20% of CSE students on the Dean's List at Lovely Professional University."
+  },
+  {
+    id: 6,
     title: "Hackathon Winner",
     org: "CodeFest 2023",
     date: "2023",
     icon: "🏆",
-    desc: "Secured 1st place for building an innovative web app in 24 hours."
-  },
-  {
-    id: 2,
-    title: "Top 1% in LeetCode Weekly Contest",
-    org: "LeetCode",
-    date: "2024",
-    icon: "🥇",
-    desc: "Ranked in the top 1% globally in a LeetCode coding contest."
+    desc: "Secured 1st place for building an innovative full stack software application in 24 hours."
   }
 ];
 
