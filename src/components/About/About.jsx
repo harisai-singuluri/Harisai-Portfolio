@@ -38,7 +38,7 @@ const About = () => {
             />
           </div>
           <p className="text-sm sm:text-base md:text-lg text-gray-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            Java Developer and AI Enthusiast passionate about building reliable, scalable applications with clean code and strong system design. Open to Software Development Engineer (SDE), AI Engineering, and AI Automation roles, bringing Generative AI and LLM capabilities into practical software solutions.
+            Java developer passionate about building reliable, scalable applications with clean code and strong system design. Open to SDE, Java Backend Development, and AI Automation roles, integrating practical Generative AI and LLM workflows into software solutions.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start mt-4 sm:mt-6">
             <a
