@@ -186,6 +186,28 @@ export const SkillsInfo = [
       ],
     },
     {
+      id: 1,
+      img: developersArenaLogo,
+      role: "Full Stack Java Developer Intern",
+      company: "The Developers Arena",
+      date: "Nov 2025 - Jan 2026",
+      highlights: [
+        "Delivered full stack application features bridging Spring Boot services with dynamic client frontends, streamlining state management and asynchronous data exchange.",
+        "Enhanced software quality by writing comprehensive JUnit and Mockito test suites, resolving regression bugs and achieving 85%+ test coverage across core modules.",
+      ],
+      skills: [
+        "Java",
+        "Spring Boot",
+        "React JS",
+        "State Management",
+        "Asynchronous APIs",
+        "JUnit",
+        "Mockito",
+        "Unit Testing",
+        "Full Stack Development",
+      ],
+    },
+    {
       id: 2,
       img: outlierLogo,
       role: "AI Intern",
@@ -209,7 +231,7 @@ export const SkillsInfo = [
       ],
     },
     {
-      id: 1,
+      id: 3,
       img: webyrootLogo,
       role: "Web Development Intern (Summer Internship)",
       company: "WebyRoot Private Limited",
