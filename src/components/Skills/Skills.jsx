@@ -46,6 +46,7 @@ const Skills = () => (
                   {category.title === "Languages" && "🧑‍💻"}
                   {category.title === "Tools" && "🛠️"}
                   {category.title === "AI & LLM Integration" && "🤖"}
+                  {category.title === "Computer Fundamentals" && "🧠"}
                 </span>
               </div>
               <h3 className="text-2xl font-bold text-white">
