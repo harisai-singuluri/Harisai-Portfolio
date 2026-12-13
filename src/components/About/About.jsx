@@ -22,8 +22,6 @@ const About = () => {
                   "Software Development Engineer",
                   "Java Developer",
                   "Tech Problem Solver",
-                  "AI Automation",
-                  "AI LLM Integration",
                   "AI Enthusiast",
                   "Content Creator",
               ]}
