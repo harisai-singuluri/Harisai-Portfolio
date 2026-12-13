@@ -81,10 +81,18 @@ const Experience = () => {
                     </div>
                   </div>
 
-                  {/* Description */}
-                  <p className="text-gray-300 leading-relaxed mb-4">
-                    {experience.desc}
-                  </p>
+                  {/* Description / Highlights */}
+                  {experience.highlights ? (
+                    <ul className="space-y-2.5 text-gray-300 text-sm sm:text-base leading-relaxed mb-5 list-disc pl-5 marker:text-cyan-400">
+                      {experience.highlights.map((item, idx) => (
+                        <li key={idx}>{item}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="text-gray-300 leading-relaxed mb-4">
+                      {experience.desc}
+                    </p>
+                  )}
 
                   {/* Skills */}
                   <div>
