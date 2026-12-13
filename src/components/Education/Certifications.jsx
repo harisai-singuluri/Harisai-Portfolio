@@ -1,15 +1,25 @@
 import { FaGithub, FaCode, FaLink, FaMedal } from 'react-icons/fa6';
+import oracleLogoImg from '../../assets/cert_logo/oracle.svg';
+import geeksforgeeksLogoImg from '../../assets/cert_logo/geeksforgeeks.svg';
+import courseraLogoImg from '../../assets/cert_logo/coursera.svg';
+import udemyLogoImg from '../../assets/cert_logo/udemy.svg';
 
+const oracleLogo = (
+  <img src={oracleLogoImg} alt="Oracle" className="w-6 h-6 object-contain" />
+);
+const geeksforgeeksLogo = (
+  <img src={geeksforgeeksLogoImg} alt="GeeksforGeeks" className="w-6 h-6 object-contain" />
+);
 const courseraLogo = (
-  <svg viewBox="0 0 40 40" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect width="40" height="40" rx="20" fill="#2A73CC"/>
-    <text x="50%" y="55%" textAnchor="middle" fill="#fff" fontSize="18" fontWeight="bold" fontFamily="Arial" dy=".3em">C</text>
-  </svg>
+  <img src={courseraLogoImg} alt="Coursera" className="w-6 h-6 object-contain" />
+);
+const udemyLogo = (
+  <img src={udemyLogoImg} alt="Udemy" className="w-6 h-6 object-contain" />
 );
 const nptelLogo = (
   <svg viewBox="0 0 40 40" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <rect width="40" height="40" rx="20" fill="#FF6F00"/>
-    <text x="50%" y="55%" textAnchor="middle" fill="#fff" fontSize="12" fontWeight="bold" fontFamily="Arial" dy=".3em">NPTEL</text>
+    <text x="50%" y="55%" textAnchor="middle" fill="#fff" fontSize="11" fontWeight="bold" fontFamily="Arial" dy=".3em">NPTEL</text>
   </svg>
 );
 
@@ -21,8 +31,8 @@ const certifications = [
     date: "October 03, 2025",
     desc: "Validated core Java programming skills including OOP concepts and Java SE 8 features.",
     link: "https://drive.google.com/file/d/148dNzqwfWJaoGfNlzgxjPXQTztN4U5i_/view?usp=sharing",
-    // icon: oracleLogo,
-    iconBg: "bg-transparent"
+    icon: oracleLogo,
+    iconBg: "bg-white"
   },
   {
     id: 2,
@@ -31,58 +41,58 @@ const certifications = [
     date: "May 2024 - June 2024",
     desc: "Completed a 16-week course covering data structures, and problem-solving techniques.",
     link: "https://drive.google.com/file/d/1FOcFyXo9o4YlPAzdmt8oveSTxsbu4Kc9/view",
-    // icon: geeksforgeeksLogo,
-    iconBg: "bg-transparent"
+    icon: geeksforgeeksLogo,
+    iconBg: "bg-white"
   },
   {
     id: 3,
     title: "GenAI for Everyone",
-    issuer: "(Coursera – Fractal Analytics)",
+    issuer: "Coursera (Fractal Analytics)",
     date: "Feb 8, 2024",
     desc: "Learned core concepts of Generative AI, use cases, and real-world business applications.",
     link: "https://drive.google.com/file/d/1kw3fO_YBWpH9av36fsRhxppal-kZUAMa/view?usp=sharing",
     icon: courseraLogo,
-    iconBg: "bg-transparent"
+    iconBg: "bg-white"
   },
   {
     id: 4,
     title: "Full Stack Web Development",
     issuer: "Udemy",
     date: "Jan 2025",
-    desc: "Completed a comprehensive full-stack development course covering frontend, backend, and database integration..",
+    desc: "Completed a comprehensive full stack development course covering frontend, backend, and database integration.",
     link: "https://drive.google.com/file/d/1ZGRzTR-xlZdcGuf7RyqFX-ZC1MWidcm7/view",
-    // icon: udemyLogo,
-    iconBg: "bg-transparent"
+    icon: udemyLogo,
+    iconBg: "bg-white"
   },
   {
     id: 5,
     title: "Cloud Computing",
     issuer: "NPTEL",
-    date: "Jan–Apr 2025",
-    desc: "Completed a 12-week NPTEL course covering cloud computing concepts, architecture, and services.",
+    date: "Jan - Apr 2025",
+    desc: "Completed a 12 week NPTEL course covering cloud computing concepts, architecture, and services.",
     link: "https://drive.google.com/file/d/1XRAxxc_ffEcc-Dnsy79tc7qm4wM69GtF/view?usp=sharing",
     icon: nptelLogo,
-    iconBg: "bg-transparent"
+    iconBg: "bg-white"
   },
   {
     id: 6,
     title: "Introduction to Large Language Models",
-    issuer: "Coursera – Google Cloud",
+    issuer: "Coursera (Google Cloud)",
     date: "Feb 22, 2024",
     desc: "Learned fundamentals of Large Language Models, their working, and real-world applications.",
     link: "https://drive.google.com/file/d/1gxGKLapxou_w4xVK2VfEDxY3ZNnb1QPY/view?usp=sharing",
     icon: courseraLogo,
-    iconBg: "bg-transparent"
+    iconBg: "bg-white"
   },
   {
     id: 7,
     title: "Oracle Cloud Infrastructure Networking Professional",
-    issuer: "NPTEL",
+    issuer: "Oracle",
     date: "October 17, 2025",
     desc: "Demonstrated expertise in OCI networking concepts, services, and implementation.",
     link: "https://drive.google.com/file/d/1qj3RLqy3bm7_-yfUwRns5OxhC_eR_Avr/view?usp=sharing",
-    // icon: oracleLogo,
-    iconBg: "bg-transparent"
+    icon: oracleLogo,
+    iconBg: "bg-white"
   },
 ];
 
@@ -234,9 +244,9 @@ const Certifications = () => (
             key={cert.id}
             className="bg-gradient-to-br from-indigo-800/60 to-cyan-800/40 rounded-2xl p-8 border border-cyan-400/30 shadow-lg hover:scale-105 hover:shadow-cyan-500/20 transition-all duration-300 flex flex-col items-start relative"
           >
-            <div className="flex items-center gap-3 mb-2">
+            <div className="flex items-start justify-between gap-3 mb-2 w-full">
               <h3 className="text-xl font-bold text-white">{cert.title}</h3>
-              <span className={`w-9 h-9 rounded-full flex items-center justify-center shadow ring-2 ring-slate-900 ${cert.iconBg}`} title={cert.issuer}>
+              <span className={`w-10 h-10 flex-shrink-0 rounded-full flex items-center justify-center shadow ring-2 ring-slate-900 ${cert.iconBg}`} title={cert.issuer}>
                 {cert.icon}
               </span>
             </div>
