@@ -47,7 +47,7 @@ const Footer = () => {
             <div>
               {/* The PDF should be placed in the public folder at /Vivek_Kumar_CV.pdf */}
               <a
-                href="https://drive.google.com/file/d/1RxxytGlnbsRLKwMAO27LlbRlJzwMpU0b/view"
+                href="https://drive.google.com/file/d/1ROlvXF5dKwFasYcMxOZG0mJ97NY9ffBp/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:inline-flex items-center justify-center px-4 py-3 sm:py-2 bg-gradient-to-r from-cyan-500 to-indigo-500 text-white text-sm font-medium rounded-md shadow-sm hover:scale-105 transition-transform duration-200"

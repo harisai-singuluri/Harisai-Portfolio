@@ -112,7 +112,7 @@ const AnimatedStats = () => {
           <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-cyan-400/40 transition-all duration-300">
             <div className="text-3xl mb-4">💻</div>
             <h3 className="text-xl font-bold text-white mb-3">Full Stack Development</h3>
-            <p className="text-gray-400">Expert in MERN stack with production deployments on Vercel and modern cloud platforms</p>
+            <p className="text-gray-400">Confident in Java development with AI integration, scalable backend services, and production deployments on modern cloud platforms</p>
           </div>
 
           <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-cyan-400/40 transition-all duration-300">
@@ -124,7 +124,7 @@ const AnimatedStats = () => {
           <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-cyan-400/40 transition-all duration-300">
             <div className="text-3xl mb-4">🤝</div>
             <h3 className="text-xl font-bold text-white mb-3">Community Contributor</h3>
-            <p className="text-gray-400">Active on GitHub, LeetCode, Linkdin, and other platforms solving problems</p>
+            <p className="text-gray-400">Active on GitHub, LeetCode, LinkedIn, and other platforms solving problems</p>
           </div>
         </div>
       </div>

@@ -65,7 +65,7 @@ const Contact = () => {
 
   const handleDownloadCV = () => {
     const link = document.createElement('a');
-    link.href = 'https://drive.google.com/file/d/1RxxytGlnbsRLKwMAO27LlbRlJzwMpU0b/view';
+    link.href = 'https://drive.google.com/file/d/1ROlvXF5dKwFasYcMxOZG0mJ97NY9ffBp/view?usp=sharing';
     link.download = 'Singuluri_Harisai_CV.pdf';
     document.body.appendChild(link);
     link.click();
@@ -166,7 +166,7 @@ const Contact = () => {
                 <span>Send Email</span>
               </a>
               <p className="text-xs text-gray-400 mt-2 text-center">
-                <span className="italic">Note: This will open your default email app. If nothing happens, please use the contact form or email me directly at <a href="mailto:vivekkumarlpu1@gmail.com" className="underline text-yellow-300">singuluriharisai143@gmail.com</a>.</span>
+                <span className="italic">Note: This will open your default email app. If nothing happens, please use the contact form or email me directly at <a href="mailto:singuluriharisai143@gmail.com" className="underline text-yellow-300">singuluriharisai143@gmail.com</a>.</span>
               </p>
             </div>
 

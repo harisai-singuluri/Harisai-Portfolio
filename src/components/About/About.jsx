@@ -19,10 +19,13 @@ const About = () => {
           <div className="text-lg sm:text-2xl md:text-3xl font-bold bg-gradient-to-r from-indigo-400 via-sky-400 to-cyan-400 bg-clip-text text-transparent mb-2 min-h-12">
             <ReactTypingEffect
               text={[
-                  "Software Development",
-                  "App Developer",
+                  "Software Development Engineer",
                   "Tech Problem Solver",
+                  "AI Enthusiast",
+                  "Java Developer",
                   "Content Creator",
+                  "AI Engineer",
+                  "AI Automation",
               ]}
               speed={100}
               eraseSpeed={50}
@@ -35,7 +38,7 @@ const About = () => {
             />
           </div>
           <p className="text-sm sm:text-base md:text-lg text-gray-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            Software developer passionate about building reliable, scalable, and high-performance applications. Focused on clean code and efficient system design, with strong Java proficiency and an active interest in learning, upskilling, and integrating AI into software solutions.
+            Java developer with AI integration, passionate about building reliable, scalable, and high-performance applications. Open to roles in AI Full Stack Development, AI Integration, and AI Engineering — focused on clean code, efficient system design, and integrating Generative AI and LLM solutions into software.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start mt-4 sm:mt-6">
             <a
@@ -45,7 +48,7 @@ const About = () => {
               My Projects
             </a>
             <a
-              href="https://drive.google.com/file/d/1RxxytGlnbsRLKwMAO27LlbRlJzwMpU0b/view"
+              href="https://drive.google.com/file/d/1ROlvXF5dKwFasYcMxOZG0mJ97NY9ffBp/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 border-2 border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-sm sm:text-lg"

@@ -29,10 +29,14 @@ const Skills = () => (
 
       {/* Skill Categories */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        {SkillsInfo.map((category) => (
+        {SkillsInfo.map((category, index) => (
           <div
             key={category.title}
-            className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-cyan-400/40 transition-all duration-500 hover:shadow-xl hover:shadow-cyan-500/10 hover:scale-105"
+            className={`bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-cyan-400/40 transition-all duration-500 hover:shadow-xl hover:shadow-cyan-500/10 hover:scale-105 ${
+              SkillsInfo.length % 2 !== 0 && index === SkillsInfo.length - 1
+                ? "lg:col-span-2 lg:w-[calc(50%-1rem)] lg:mx-auto w-full"
+                : ""
+            }`}
           >
             <div className="flex items-center justify-center mb-6">
               <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-cyan-500 rounded-xl flex items-center justify-center mr-4">
@@ -41,6 +45,7 @@ const Skills = () => (
                   {category.title === "Backend" && "🖥️"}
                   {category.title === "Languages" && "🧑‍💻"}
                   {category.title === "Tools" && "🛠️"}
+                  {category.title === "AI & LLM Integration" && "🤖"}
                 </span>
               </div>
               <h3 className="text-2xl font-bold text-white">
@@ -62,11 +67,21 @@ const Skills = () => (
                     key={skill.name}
                     className="group flex flex-col items-center justify-center space-y-2 bg-slate-700/30 border border-slate-600/50 rounded-xl py-4 px-3 text-center hover:border-cyan-400/50 hover:bg-gradient-to-br hover:from-indigo-500/10 hover:to-cyan-500/10 transition-all duration-300 transform hover:scale-105 hover:shadow-lg"
                   >
-                    <img
-                      src={skill.logo}
-                      alt={`${skill.name} logo`}
-                      className="w-8 h-8 sm:w-10 sm:h-10 group-hover:scale-110 transition-transform duration-300"
-                    />
+                    {skill.logo ? (
+                      <img
+                        src={skill.logo}
+                        alt={`${skill.name} logo`}
+                        className="w-8 h-8 sm:w-10 sm:h-10 group-hover:scale-110 transition-transform duration-300"
+                      />
+                    ) : (
+                      <span
+                        role="img"
+                        aria-label={skill.name}
+                        className="w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center text-2xl sm:text-3xl leading-none group-hover:scale-110 transition-transform duration-300"
+                      >
+                        {skill.emoji}
+                      </span>
+                    )}
                     <span className="text-sm sm:text-base text-gray-300 group-hover:text-white font-medium">
                       {skill.name}
                     </span>

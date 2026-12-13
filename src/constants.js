@@ -59,7 +59,7 @@ import fundrootLogo from './assets/work_logo/fundroot.png';
 import windowsLogo from './assets/windows.png';
 import weatherinfoLogo from './assets/weather.png';
 import shecarelogo from './assets/work_logo/SheCare.png';
-import urls from './assets/work_logo/⁠URLShortener.png';
+import urls from './assets/work_logo/URLShortener.png';
 
 
 export const SkillsInfo = [
@@ -115,8 +115,25 @@ export const SkillsInfo = [
       { name: 'Vercel', logo: vercelLogo },
       { name: 'Netlify', logo: netlifyLogo },
       { name: 'Figma', logo: figmaLogo },
+      { name: 'Maven', emoji: '📦' },
+      { name: 'OpenAI', emoji: '🤖' },
+      { name: 'Anthropic', emoji: '🧠' },
       // { name: 'Linux', logo: linuxLogo },
       // { name: 'Wireshark', logo: wiresharkLogo },
+    ],
+  },
+  {
+    title: 'AI & LLM Integration',
+    skills: [
+      { name: 'Generative AI', emoji: '✨' },
+      { name: 'LLM APIs', emoji: '🤖' },
+      { name: 'AI Integration', emoji: '🔗' },
+      { name: 'AI Automation', emoji: '⚡' },
+      { name: 'RAG Systems', emoji: '📚' },
+      { name: 'LangChain', emoji: '🦜' },
+      { name: 'LangGraph', emoji: '🕸️' },
+      { name: 'Spring AI', emoji: '🌱' },
+      { name: 'Prompt Engineering', emoji: '💬' },
     ],
   },
 ];
@@ -125,25 +142,24 @@ export const SkillsInfo = [
     {
       id: 0,
       img: outlierLogo,
-      role: "Fullstack Developer | Freelancer",
-      company: "Online Digital & Outlier Platform",
+      role: "AI Intern",
+      company: "Outlier Platform",
       date: "November 2024 - Present",
-      desc: "Experienced Fullstack Developer with expertise in MERN stack development and international freelancing. Successfully delivered scalable web applications and completed USDT-based international projects. Demonstrated strong problem-solving skills, team collaboration, and client communication while maintaining high code quality and responsive design standards.",
+      desc: "Worked as an AI Intern on the Outlier platform, evaluating and refining Large Language Model (LLM) responses, coding solutions, and prompt engineering workflows. Leveraged Java development and AI integration skills to validate complex reasoning, software architecture, and generative AI outputs with high accuracy and quality standards.",
       skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React JS",
-        "TypeScript",
-        "Node JS",
-        "Tailwind CSS",
-        "MongoDb",
-        "Redux",
-        "Next Js",
-        "Team Collaboration",
+        "Generative AI",
+        "LLM APIs",
+        "AI Integration",
+        "AI Automation",
+        "RAG Systems",
+        "LangChain",
+        "LangGraph",
+        "Prompt Engineering",
+        "Java",
+        "Spring Boot",
+        "Python",
         "Problem-solving",
-        "Client Communication",
-        "Responsive Design",
+        "Team Collaboration",
       ],
     },
     {
@@ -204,13 +220,13 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 1,
-      title: "URL Shortener | High-Performance Link Management System",
+      title: "Trimrr – Enterprise URL Shortener & Real-Time Analytics",
       description:
-        "A scalable URL shortener system capable of handling 50K+ requests per day, offering QR code generation, custom link expiration, and fast response times using caching.",
+        "A high-throughput Java 21 & Spring Boot 3 enterprise URL shortener achieving sub-15ms redirect latency and 100k+ RPM non-blocking architecture, featuring encrypted passcode shielding, self-destruct click limits, custom branded QR generation, and asynchronous real-time analytics.",
       image: urls,
-      tags: ["React JS", "Next.js", "Tailwind CSS", "Node.js", "Express.js", "MySQL","MongoDB","Redis"],
+      tags: ["Java 21", "Spring Boot 3", "REST API", "Redis", "MySQL", "React JS", "Tailwind CSS"],
       github: "https://github.com/harisai-singuluri?tab=repositories",
-      webapp: "https://url-shortener-master-liard.vercel.app/",
+      webapp: "https://trimrr-urlshortner.vercel.app/",
     },
     {
       id: 2,
@@ -218,7 +234,7 @@ export const SkillsInfo = [
       description:
         "An AI-based web application that educates women about PCOD and provides personalized health guidance through a chatbot, including symptom analysis and actionable tips.",
       image: shecarelogo,
-      tags: ["React JS", "Next.js", "Tailwind CSS", "AI/Chatbot ", "Integration"],
+      tags: ["Java", "Spring Boot", "Spring AI", "AI/Chatbot", "AI Integration", "MongoDB", "React JS", "Tailwind CSS"],
       github: "https://github.com/harisai-singuluri?tab=repositories",
       webapp: "https://she-s-care-a94e.vercel.app/login",
     },
@@ -228,7 +244,7 @@ export const SkillsInfo = [
       description:
         "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information.Simply enter a GitHub username, and the app fetches comprehensive data including profile stats, repositories, followers, and contributions.The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
       image: movierecLogo,
-      tags: ["React JS", "Node.js", "Tailwind CSS", "GitHub REST API"],
+      tags: ["Java", "Spring Boot", "React JS", "Tailwind CSS", "GitHub REST API"],
       github: "https://github.com/harisai-singuluri/Github-Profile-Checker",
       webapp: "https://github-profile-checker-xi.vercel.app/",
     },
@@ -238,7 +254,7 @@ export const SkillsInfo = [
       description:
         "FundRoots is a modern platform showcasing funding-focused features and clean UI.",
       image: fundrootLogo,
-      tags: ["React JS", "Next.js", "Tailwind CSS", "Node.js", "Express.js", "MySQL","MongoDB","JWT Authentication","REST API"],
+      tags: ["Java", "Spring Boot", "React JS", "Next.js", "Tailwind CSS", "MySQL", "JWT Authentication", "REST API"],
       github: "https://github.com/harisai-singuluri/FundRoot",
       webapp: "https://fund-root.vercel.app/",
     },
@@ -248,7 +264,7 @@ export const SkillsInfo = [
       description:
         "A comprehensive weather application built with React.js that provides real-time weather information for cities worldwide. Users can search for any city and get detailed weather data including temperature, humidity, wind speed, and weather conditions. The app features a clean, responsive design with dynamic weather icons and provides both current weather and forecast information.",
       image: weatherinfoLogo,
-      tags: ["React JS", "API", "Weather API", "CSS", "Javascript"],
+      tags: ["Java", "React JS", "REST API", "Weather API", "CSS", "JavaScript"],
       github: "https://github.com/harisai-singuluri/Wheather-Info-main",
       webapp: "https://wheather-info-main.vercel.app/",
     },
@@ -259,7 +275,7 @@ export const SkillsInfo = [
       description:
         "A modern, responsive consultancy website built with React.js and deployed on Vercel, designed to guide students and parents through the journey of college admissions, career options, education loans, and study abroad opportunities.The platform features a clean UI, fast performance, and well-structured content to help students make the right academic and financial choices with ease.",
       image: npmLogo,
-      tags: ["React JS", "Node.js", "Tailwind CSS", "MongoDB"],
+      tags: ["Java", "Spring Boot", "React JS", "Tailwind CSS", "MySQL"],
       github: "https://github.com/harisai-singuluri?tab=repositories", 
       webapp: "https://github.com/harisai-singuluri?tab=repositories", 
     },
