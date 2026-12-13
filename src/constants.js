@@ -45,10 +45,17 @@ import langGraphLogo from './assets/tech_logo/langgraph.svg';
 import langChainLogo from './assets/tech_logo/langchain.svg';
 import springAiLogo from './assets/tech_logo/springai.svg';
 import promptEngLogo from './assets/tech_logo/prompteng.svg';
+import osLogo from './assets/tech_logo/os.svg';
+import cnLogo from './assets/tech_logo/cn.svg';
+import dbmsLogo from './assets/tech_logo/dbms.svg';
+import oopsLogo from './assets/tech_logo/oops.svg';
+import dsaLogo from './assets/tech_logo/dsa.svg';
 // import linuxLogo from './assets/tech_logo/Linux logo.jpg';
 // import wiresharkLogo from './assets/tech_logo/wireshark.jpg';
 
 // Experience Section Logo's
+import zaalimaLogo from './assets/company_logo/zaalima.svg';
+import developersArenaLogo from './assets/company_logo/developersarena.svg';
 import outlierLogo from './assets/company_logo/outlier.png';
 // import agcLogo from './assets/company_logo/agc_logo.png';
 
@@ -81,9 +88,19 @@ export const SkillsInfo = [
     title: 'Languages',
     skills: [
       { name: 'Java', logo: javaLogo },
-      { name: 'SQL', logo: sqlLogo },
       { name: 'Python', logo: pythonLogo },
+      { name: 'SQL', logo: sqlLogo },
       { name: 'JavaScript', logo: javascriptLogo },
+    ],
+  },
+  {
+    title: 'Frontend',
+    skills: [
+      { name: 'HTML', logo: htmlLogo },
+      { name: 'CSS', logo: cssLogo },
+      { name: 'JavaScript', logo: javascriptLogo },
+      { name: 'React JS', logo: reactjsLogo },
+      { name: 'Bootstrap', logo: bootstrapLogo },
     ],
   },
   {
@@ -116,13 +133,13 @@ export const SkillsInfo = [
     ],
   },
   {
-    title: 'Frontend',
+    title: 'Computer Fundamentals',
     skills: [
-      { name: 'HTML', logo: htmlLogo },
-      { name: 'CSS', logo: cssLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      { name: 'Bootstrap', logo: bootstrapLogo },
+      { name: 'Operating Systems', logo: osLogo },
+      { name: 'Computer Networks', logo: cnLogo },
+      { name: 'DBMS', logo: dbmsLogo },
+      { name: 'OOPs', logo: oopsLogo },
+      { name: 'DSA', logo: dsaLogo },
     ],
   },
   {
