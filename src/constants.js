@@ -163,6 +163,30 @@ export const SkillsInfo = [
   export const experiences = [
     {
       id: 0,
+      img: zaalimaLogo,
+      role: "Java Full Stack Developer Intern",
+      company: "Zaalima Development Pvt. Ltd.",
+      date: "Jul 2026 - Oct 2026",
+      highlights: [
+        "Engineered modular backend services using Java and Spring Boot, delivering 15+ production REST APIs with strict DTO validation and clean layered architecture.",
+        "Optimized database access by implementing a Redis caching layer and query indexing, cutting API response times by 35% and reducing database load by 40%.",
+        "Collaborated in Agile sprints to refactor core business logic, eliminating data transmission bottlenecks and resolving 20+ defect tickets prior to deployment.",
+      ],
+      skills: [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "DTO Validation",
+        "Layered Architecture",
+        "Redis",
+        "Query Indexing",
+        "SQL",
+        "Agile",
+        "Debugging",
+      ],
+    },
+    {
+      id: 2,
       img: outlierLogo,
       role: "AI Intern",
       company: "Outlier Platform",
