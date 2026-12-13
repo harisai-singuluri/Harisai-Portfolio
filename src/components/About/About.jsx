@@ -20,12 +20,12 @@ const About = () => {
             <ReactTypingEffect
               text={[
                   "Software Development Engineer",
-                  "Tech Problem Solver",
-                  "AI Enthusiast",
                   "Java Developer",
-                  "Content Creator",
-                  "AI Engineer",
+                  "Tech Problem Solver",
                   "AI Automation",
+                  "AI LLM Integration",
+                  "AI Enthusiast",
+                  "Content Creator",
               ]}
               speed={100}
               eraseSpeed={50}
