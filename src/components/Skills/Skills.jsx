@@ -104,7 +104,7 @@ const Skills = () => (
             Always Learning
           </h3>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Continuously upskilling in Java backend engineering and AI automation to build effective software solutions with speed and accuracy.
+            Continuously upskilling with the latest technologies across software development, AI integration, and AI automation to build reliable software solutions with speed and accuracy.
           </p>
         </div>
       </div>
