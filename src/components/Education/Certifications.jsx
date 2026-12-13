@@ -20,7 +20,7 @@ const certifications = [
     issuer: "Oracle",
     date: "October 03, 2025",
     desc: "Validated core Java programming skills including OOP concepts and Java SE 8 features.",
-    link: "https://drive.google.com/file/d/1wlAQEk3QMYyPK2uqcq8nUpxAGoVJzGVL/view",
+    link: "https://drive.google.com/file/d/148dNzqwfWJaoGfNlzgxjPXQTztN4U5i_/view?usp=sharing",
     // icon: oracleLogo,
     iconBg: "bg-transparent"
   },
