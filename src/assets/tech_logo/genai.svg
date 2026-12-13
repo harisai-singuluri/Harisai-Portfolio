@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="genaiGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 10L32.5 23.5L46 28L32.5 32.5L28 46L23.5 32.5L10 28L23.5 23.5L28 10Z" fill="url(#genaiGrad)"/>
+  <path d="M47 36L49.2 42.8L56 45L49.2 47.2L47 54L44.8 47.2L38 45L44.8 42.8L47 36Z" fill="#38BDF8"/>
+  <path d="M47 10L48.5 14.5L53 16L48.5 17.5L47 22L45.5 17.5L41 16L45.5 14.5L47 10Z" fill="#C084FC"/>
+</svg>
