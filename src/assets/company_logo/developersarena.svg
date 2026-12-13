@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0F172A"/>
-  <rect x="4" y="4" width="56" height="56" rx="11" stroke="#818CF8" stroke-width="3"/>
-  <path d="M20 44L32 18L44 44M24.5 36H39.5" stroke="#A5B4FC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="daGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#daGrad)"/>
+  <path d="M16 21H24C29.5 21 33 25 33 32C33 39 29.5 43 24 43H16V21Z" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M36 43L43 21L50 43M38.5 36H47.5" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
