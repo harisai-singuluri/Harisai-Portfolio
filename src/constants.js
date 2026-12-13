@@ -257,7 +257,7 @@ export const SkillsInfo = [
       school: "Lovely Professional University, Phagwara",
       link: "https://www.lpu.in/",
       wikipedia: "https://en.wikipedia.org/wiki/Lovely_Professional_University",
-      date: "Sept 2022 - July 2026",
+      date: "Aug 2022 - June 2026",
       grade: "7.51 CGPA",
       desc: "Currently pursuing my B.Tech in Computer Science & Engineering at LPU. The curriculum covers core areas like Data Structures, Algorithms, Web Development, and Software Engineering, providing hands-on experience through projects and internships.",
       degree: "B.Tech in CSE",
