@@ -103,8 +103,7 @@ const Skills = () => (
             Always Learning
           </h3>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            I&apos;m constantly expanding my skill set and staying updated with the latest technologies 
-            to deliver the best solutions for modern web applications.
+            Continuously upskilling in Java backend engineering and AI automation to build effective software solutions with speed and accuracy.
           </p>
         </div>
       </div>
